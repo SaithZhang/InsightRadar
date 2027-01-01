@@ -1,5 +1,7 @@
 # InsightRadar · 接续入口
 
+2027-01-01 · 独立分支 `experiment/java21-25-concurrency-p0` 已完成 [Java 21 / 25 并发实验](experiments/concurrency-p0/INTERVIEW.md)。实验只运行合成回放和本机回环服务。服务配置、预算、交易权限和既有数据保持原样。重跑见[命令与口径](experiments/concurrency-p0/README.md)。
+
 保存日期 2026-11-09，Asia/Shanghai。当前开发目录为 `insightradar`，基线为 V0.02。分支 `codex/v002-baseline`，远端为原 `SaithZhang/InsightRadar` 仓库。精确提交以当前分支 HEAD 为准。
 
 切换接续 · 旧 Python 项目归档在同级 `insightradar-archive-20261109`。此前目录名 `insightradar-v002` 作为历史路径的兼容链接。新工程沿用既有 PostgreSQL 数据。盘后先显示腾讯确认的当日不复权收盘，BaoStock 校验后通过「更新技术指标」生成新报告。详见 [实现记录](docs/IMPLEMENTATION_PROGRESS.md)。

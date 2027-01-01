@@ -130,3 +130,8 @@ Current: all gates pending. Missing handoff README is replaced by this repositor
 - 桌面与手机均验证报价可以在报告行情阶段独立显示。固定时点覆盖盘中、陈旧、停牌、错代码和报价冲突。54 项 Java、4 项前端单测、12 项浏览器测试和生产构建通过。
 - 本机目录已切为 `insightradar`，旧 Python 工程移至 `insightradar-archive-20261109`，旧持仓导入服务已停止。既有 PostgreSQL 报告、持仓、行情和公告的指纹在重启前后一致。腾讯接口实时核对沪电 11 月 9 日收盘为 77.10 元。回执位于本地 `data/acceptance/canonical-switch/`。
 - 发布分支为原公开仓库 `SaithZhang/InsightRadar` 的 `codex/v002-baseline`。以公开主分支为父提交发布当前源码，旧 Python 本地历史和运行数据保留在本机。全市场与 Windows 验收待补。
+
+## 2027-01-01 · 独立并发实验 P0
+
+- 在 `experiment/java21-25-concurrency-p0` 增加双 JDK 四组回放、JFR 机制对照、真实 Python 子进程合成回放及异步编排故障测试。无生产代码变更。
+- 两套 JVM 各 53 项后端测试通过、1 项外部 PDF 测试跳过。基线差异在实验波动范围内，暂保留现有执行器。见[面试案例](../experiments/concurrency-p0/INTERVIEW.md)和[复现说明](../experiments/concurrency-p0/README.md)。
